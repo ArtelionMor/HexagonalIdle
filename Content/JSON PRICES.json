@@ -1,0 +1,786 @@
+[
+  {
+    "Name": 1,
+    "lvl": 1,
+    "Shop": 5,
+    "Hospital": 5,
+    "Residence": 5,
+    "PowerPlant": 5
+  },
+  {
+    "Name": 2,
+    "lvl": 2,
+    "Shop": 6,
+    "Hospital": 6,
+    "Residence": 6,
+    "PowerPlant": 6
+  },
+  {
+    "Name": 3,
+    "lvl": 3,
+    "Shop": 7,
+    "Hospital": 7,
+    "Residence": 7,
+    "PowerPlant": 7
+  },
+  {
+    "Name": 4,
+    "lvl": 4,
+    "Shop": 9,
+    "Hospital": 9,
+    "Residence": 9,
+    "PowerPlant": 9
+  },
+  {
+    "Name": 5,
+    "lvl": 5,
+    "Shop": 11,
+    "Hospital": 11,
+    "Residence": 11,
+    "PowerPlant": 11
+  },
+  {
+    "Name": 6,
+    "lvl": 6,
+    "Shop": 15,
+    "Hospital": 15,
+    "Residence": 15,
+    "PowerPlant": 15
+  },
+  {
+    "Name": 7,
+    "lvl": 7,
+    "Shop": 21,
+    "Hospital": 21,
+    "Residence": 21,
+    "PowerPlant": 21
+  },
+  {
+    "Name": 8,
+    "lvl": 8,
+    "Shop": 29,
+    "Hospital": 29,
+    "Residence": 29,
+    "PowerPlant": 29
+  },
+  {
+    "Name": 9,
+    "lvl": 9,
+    "Shop": 42,
+    "Hospital": 42,
+    "Residence": 42,
+    "PowerPlant": 42
+  },
+  {
+    "Name": 10,
+    "lvl": 10,
+    "Shop": 61,
+    "Hospital": 61,
+    "Residence": 61,
+    "PowerPlant": 61
+  },
+  {
+    "Name": 11,
+    "lvl": 11,
+    "Shop": 90,
+    "Hospital": 90,
+    "Residence": 90,
+    "PowerPlant": 90
+  },
+  {
+    "Name": 12,
+    "lvl": 12,
+    "Shop": 133,
+    "Hospital": 133,
+    "Residence": 133,
+    "PowerPlant": 133
+  },
+  {
+    "Name": 13,
+    "lvl": 13,
+    "Shop": 198,
+    "Hospital": 198,
+    "Residence": 198,
+    "PowerPlant": 198
+  },
+  {
+    "Name": 14,
+    "lvl": 14,
+    "Shop": 295,
+    "Hospital": 295,
+    "Residence": 295,
+    "PowerPlant": 295
+  },
+  {
+    "Name": 15,
+    "lvl": 15,
+    "Shop": 441,
+    "Hospital": 441,
+    "Residence": 441,
+    "PowerPlant": 441
+  },
+  {
+    "Name": 16,
+    "lvl": 16,
+    "Shop": 660,
+    "Hospital": 660,
+    "Residence": 660,
+    "PowerPlant": 660
+  },
+  {
+    "Name": 17,
+    "lvl": 17,
+    "Shop": 989,
+    "Hospital": 989,
+    "Residence": 989,
+    "PowerPlant": 989
+  },
+  {
+    "Name": 18,
+    "lvl": 18,
+    "Shop": 1481,
+    "Hospital": 1481,
+    "Residence": 1481,
+    "PowerPlant": 1481
+  },
+  {
+    "Name": 19,
+    "lvl": 19,
+    "Shop": 2220,
+    "Hospital": 2220,
+    "Residence": 2220,
+    "PowerPlant": 2220
+  },
+  {
+    "Name": 20,
+    "lvl": 20,
+    "Shop": 3329,
+    "Hospital": 3329,
+    "Residence": 3329,
+    "PowerPlant": 3329
+  },
+  {
+    "Name": 21,
+    "lvl": 21,
+    "Shop": 4991,
+    "Hospital": 4991,
+    "Residence": 4991,
+    "PowerPlant": 4991
+  },
+  {
+    "Name": 22,
+    "lvl": 22,
+    "Shop": 7485,
+    "Hospital": 7485,
+    "Residence": 7485,
+    "PowerPlant": 7485
+  },
+  {
+    "Name": 23,
+    "lvl": 23,
+    "Shop": 11226,
+    "Hospital": 11226,
+    "Residence": 11226,
+    "PowerPlant": 11226
+  },
+  {
+    "Name": 24,
+    "lvl": 24,
+    "Shop": 16838,
+    "Hospital": 16838,
+    "Residence": 16838,
+    "PowerPlant": 16838
+  },
+  {
+    "Name": 25,
+    "lvl": 25,
+    "Shop": 25255,
+    "Hospital": 25255,
+    "Residence": 25255,
+    "PowerPlant": 25255
+  },
+  {
+    "Name": 26,
+    "lvl": 26,
+    "Shop": 37880,
+    "Hospital": 37880,
+    "Residence": 37880,
+    "PowerPlant": 37880
+  },
+  {
+    "Name": 27,
+    "lvl": 27,
+    "Shop": 56819,
+    "Hospital": 56819,
+    "Residence": 56819,
+    "PowerPlant": 56819
+  },
+  {
+    "Name": 28,
+    "lvl": 28,
+    "Shop": 85226,
+    "Hospital": 85226,
+    "Residence": 85226,
+    "PowerPlant": 85226
+  },
+  {
+    "Name": 29,
+    "lvl": 29,
+    "Shop": 127838,
+    "Hospital": 127838,
+    "Residence": 127838,
+    "PowerPlant": 127838
+  },
+  {
+    "Name": 30,
+    "lvl": 30,
+    "Shop": 191755,
+    "Hospital": 191755,
+    "Residence": 191755,
+    "PowerPlant": 191755
+  },
+  {
+    "Name": 31,
+    "lvl": 31,
+    "Shop": 287630,
+    "Hospital": 287630,
+    "Residence": 287630,
+    "PowerPlant": 287630
+  },
+  {
+    "Name": 32,
+    "lvl": 32,
+    "Shop": 431443,
+    "Hospital": 431443,
+    "Residence": 431443,
+    "PowerPlant": 431443
+  },
+  {
+    "Name": 33,
+    "lvl": 33,
+    "Shop": 647163,
+    "Hospital": 647163,
+    "Residence": 647163,
+    "PowerPlant": 647163
+  },
+  {
+    "Name": 34,
+    "lvl": 34,
+    "Shop": 970743,
+    "Hospital": 970743,
+    "Residence": 970743,
+    "PowerPlant": 970743
+  },
+  {
+    "Name": 35,
+    "lvl": 35,
+    "Shop": 1456113,
+    "Hospital": 1456113,
+    "Residence": 1456113,
+    "PowerPlant": 1456113
+  },
+  {
+    "Name": 36,
+    "lvl": 36,
+    "Shop": 2184168,
+    "Hospital": 2184168,
+    "Residence": 2184168,
+    "PowerPlant": 2184168
+  },
+  {
+    "Name": 37,
+    "lvl": 37,
+    "Shop": 3276250,
+    "Hospital": 3276250,
+    "Residence": 3276250,
+    "PowerPlant": 3276250
+  },
+  {
+    "Name": 38,
+    "lvl": 38,
+    "Shop": 4914373,
+    "Hospital": 4914373,
+    "Residence": 4914373,
+    "PowerPlant": 4914373
+  },
+  {
+    "Name": 39,
+    "lvl": 39,
+    "Shop": 7371558,
+    "Hospital": 7371558,
+    "Residence": 7371558,
+    "PowerPlant": 7371558
+  },
+  {
+    "Name": 40,
+    "lvl": 40,
+    "Shop": 11057336,
+    "Hospital": 11057336,
+    "Residence": 11057336,
+    "PowerPlant": 11057336
+  },
+  {
+    "Name": 41,
+    "lvl": 41,
+    "Shop": 16586002,
+    "Hospital": 16586002,
+    "Residence": 16586002,
+    "PowerPlant": 16586002
+  },
+  {
+    "Name": 42,
+    "lvl": 42,
+    "Shop": 24879001,
+    "Hospital": 24879001,
+    "Residence": 24879001,
+    "PowerPlant": 24879001
+  },
+  {
+    "Name": 43,
+    "lvl": 43,
+    "Shop": 37318500,
+    "Hospital": 37318500,
+    "Residence": 37318500,
+    "PowerPlant": 37318500
+  },
+  {
+    "Name": 44,
+    "lvl": 44,
+    "Shop": 55977748,
+    "Hospital": 55977748,
+    "Residence": 55977748,
+    "PowerPlant": 55977748
+  },
+  {
+    "Name": 45,
+    "lvl": 45,
+    "Shop": 83966621,
+    "Hospital": 83966621,
+    "Residence": 83966621,
+    "PowerPlant": 83966621
+  },
+  {
+    "Name": 46,
+    "lvl": 46,
+    "Shop": 125949929,
+    "Hospital": 125949929,
+    "Residence": 125949929,
+    "PowerPlant": 125949929
+  },
+  {
+    "Name": 47,
+    "lvl": 47,
+    "Shop": 188924892,
+    "Hospital": 188924892,
+    "Residence": 188924892,
+    "PowerPlant": 188924892
+  },
+  {
+    "Name": 48,
+    "lvl": 48,
+    "Shop": 283387337,
+    "Hospital": 283387337,
+    "Residence": 283387337,
+    "PowerPlant": 283387337
+  },
+  {
+    "Name": 49,
+    "lvl": 49,
+    "Shop": 425081004,
+    "Hospital": 425081004,
+    "Residence": 425081004,
+    "PowerPlant": 425081004
+  },
+  {
+    "Name": 50,
+    "lvl": 50,
+    "Shop": 637621504,
+    "Hospital": 637621504,
+    "Residence": 637621504,
+    "PowerPlant": 637621504
+  },
+  {
+    "Name": 51,
+    "lvl": 51,
+    "Shop": 956432254,
+    "Hospital": 956432254,
+    "Residence": 956432254,
+    "PowerPlant": 956432254
+  },
+  {
+    "Name": 52,
+    "lvl": 52,
+    "Shop": 1434648379,
+    "Hospital": 1434648379,
+    "Residence": 1434648379,
+    "PowerPlant": 1434648379
+  },
+  {
+    "Name": 53,
+    "lvl": 53,
+    "Shop": 2151972567,
+    "Hospital": 2151972567,
+    "Residence": 2151972567,
+    "PowerPlant": 2151972567
+  },
+  {
+    "Name": 54,
+    "lvl": 54,
+    "Shop": 3227958848,
+    "Hospital": 3227958848,
+    "Residence": 3227958848,
+    "PowerPlant": 3227958848
+  },
+  {
+    "Name": 55,
+    "lvl": 55,
+    "Shop": 4841938271,
+    "Hospital": 4841938271,
+    "Residence": 4841938271,
+    "PowerPlant": 4841938271
+  },
+  {
+    "Name": 56,
+    "lvl": 56,
+    "Shop": 7262907404,
+    "Hospital": 7262907404,
+    "Residence": 7262907404,
+    "PowerPlant": 7262907404
+  },
+  {
+    "Name": 57,
+    "lvl": 57,
+    "Shop": 10894361105,
+    "Hospital": 10894361105,
+    "Residence": 10894361105,
+    "PowerPlant": 10894361105
+  },
+  {
+    "Name": 58,
+    "lvl": 58,
+    "Shop": 16341541655,
+    "Hospital": 16341541655,
+    "Residence": 16341541655,
+    "PowerPlant": 16341541655
+  },
+  {
+    "Name": 59,
+    "lvl": 59,
+    "Shop": 24512312481,
+    "Hospital": 24512312481,
+    "Residence": 24512312481,
+    "PowerPlant": 24512312481
+  },
+  {
+    "Name": 60,
+    "lvl": 60,
+    "Shop": 36768468720,
+    "Hospital": 36768468720,
+    "Residence": 36768468720,
+    "PowerPlant": 36768468720
+  },
+  {
+    "Name": 61,
+    "lvl": 61,
+    "Shop": 55152703079,
+    "Hospital": 55152703079,
+    "Residence": 55152703079,
+    "PowerPlant": 55152703079
+  },
+  {
+    "Name": 62,
+    "lvl": 62,
+    "Shop": 82729054617,
+    "Hospital": 82729054617,
+    "Residence": 82729054617,
+    "PowerPlant": 82729054617
+  },
+  {
+    "Name": 63,
+    "lvl": 63,
+    "Shop": 124093581923,
+    "Hospital": 124093581923,
+    "Residence": 124093581923,
+    "PowerPlant": 124093581923
+  },
+  {
+    "Name": 64,
+    "lvl": 64,
+    "Shop": 186140372883,
+    "Hospital": 186140372883,
+    "Residence": 186140372883,
+    "PowerPlant": 186140372883
+  },
+  {
+    "Name": 65,
+    "lvl": 65,
+    "Shop": 279210559323,
+    "Hospital": 279210559323,
+    "Residence": 279210559323,
+    "PowerPlant": 279210559323
+  },
+  {
+    "Name": 66,
+    "lvl": 66,
+    "Shop": 418815838982,
+    "Hospital": 418815838982,
+    "Residence": 418815838982,
+    "PowerPlant": 418815838982
+  },
+  {
+    "Name": 67,
+    "lvl": 67,
+    "Shop": 628223758472,
+    "Hospital": 628223758472,
+    "Residence": 628223758472,
+    "PowerPlant": 628223758472
+  },
+  {
+    "Name": 68,
+    "lvl": 68,
+    "Shop": 942335637706,
+    "Hospital": 942335637706,
+    "Residence": 942335637706,
+    "PowerPlant": 942335637706
+  },
+  {
+    "Name": 69,
+    "lvl": 69,
+    "Shop": 1413503456557,
+    "Hospital": 1413503456557,
+    "Residence": 1413503456557,
+    "PowerPlant": 1413503456557
+  },
+  {
+    "Name": 70,
+    "lvl": 70,
+    "Shop": 2120255184834,
+    "Hospital": 2120255184834,
+    "Residence": 2120255184834,
+    "PowerPlant": 2120255184834
+  },
+  {
+    "Name": 71,
+    "lvl": 71,
+    "Shop": 3180382777249,
+    "Hospital": 3180382777249,
+    "Residence": 3180382777249,
+    "PowerPlant": 3180382777249
+  },
+  {
+    "Name": 72,
+    "lvl": 72,
+    "Shop": 4770574165872,
+    "Hospital": 4770574165872,
+    "Residence": 4770574165872,
+    "PowerPlant": 4770574165872
+  },
+  {
+    "Name": 73,
+    "lvl": 73,
+    "Shop": 7155861248806,
+    "Hospital": 7155861248806,
+    "Residence": 7155861248806,
+    "PowerPlant": 7155861248806
+  },
+  {
+    "Name": 74,
+    "lvl": 74,
+    "Shop": 10733791873207,
+    "Hospital": 10733791873207,
+    "Residence": 10733791873207,
+    "PowerPlant": 10733791873207
+  },
+  {
+    "Name": 75,
+    "lvl": 75,
+    "Shop": 16100687809808,
+    "Hospital": 16100687809808,
+    "Residence": 16100687809808,
+    "PowerPlant": 16100687809808
+  },
+  {
+    "Name": 76,
+    "lvl": 76,
+    "Shop": 24151031714711,
+    "Hospital": 24151031714711,
+    "Residence": 24151031714711,
+    "PowerPlant": 24151031714711
+  },
+  {
+    "Name": 77,
+    "lvl": 77,
+    "Shop": 36226547572064,
+    "Hospital": 36226547572064,
+    "Residence": 36226547572064,
+    "PowerPlant": 36226547572064
+  },
+  {
+    "Name": 78,
+    "lvl": 78,
+    "Shop": 54339821358094,
+    "Hospital": 54339821358094,
+    "Residence": 54339821358094,
+    "PowerPlant": 54339821358094
+  },
+  {
+    "Name": 79,
+    "lvl": 79,
+    "Shop": 81509732037140,
+    "Hospital": 81509732037140,
+    "Residence": 81509732037140,
+    "PowerPlant": 81509732037140
+  },
+  {
+    "Name": 80,
+    "lvl": 80,
+    "Shop": 122264598055708,
+    "Hospital": 122264598055708,
+    "Residence": 122264598055708,
+    "PowerPlant": 122264598055708
+  },
+  {
+    "Name": 81,
+    "lvl": 81,
+    "Shop": 183396897083560,
+    "Hospital": 183396897083560,
+    "Residence": 183396897083560,
+    "PowerPlant": 183396897083560
+  },
+  {
+    "Name": 82,
+    "lvl": 82,
+    "Shop": 275095345625338,
+    "Hospital": 275095345625338,
+    "Residence": 275095345625338,
+    "PowerPlant": 275095345625338
+  },
+  {
+    "Name": 83,
+    "lvl": 83,
+    "Shop": 412643018438006,
+    "Hospital": 412643018438006,
+    "Residence": 412643018438006,
+    "PowerPlant": 412643018438006
+  },
+  {
+    "Name": 84,
+    "lvl": 84,
+    "Shop": 618964527657008,
+    "Hospital": 618964527657008,
+    "Residence": 618964527657008,
+    "PowerPlant": 618964527657008
+  },
+  {
+    "Name": 85,
+    "lvl": 85,
+    "Shop": 928446791485510,
+    "Hospital": 928446791485510,
+    "Residence": 928446791485510,
+    "PowerPlant": 928446791485510
+  },
+  {
+    "Name": 86,
+    "lvl": 86,
+    "Shop": 1392670187228260,
+    "Hospital": 1392670187228260,
+    "Residence": 1392670187228260,
+    "PowerPlant": 1392670187228260
+  },
+  {
+    "Name": 87,
+    "lvl": 87,
+    "Shop": 2089005280842390,
+    "Hospital": 2089005280842390,
+    "Residence": 2089005280842390,
+    "PowerPlant": 2089005280842390
+  },
+  {
+    "Name": 88,
+    "lvl": 88,
+    "Shop": 3133507921263590,
+    "Hospital": 3133507921263590,
+    "Residence": 3133507921263590,
+    "PowerPlant": 3133507921263590
+  },
+  {
+    "Name": 89,
+    "lvl": 89,
+    "Shop": 4700261881895380,
+    "Hospital": 4700261881895380,
+    "Residence": 4700261881895380,
+    "PowerPlant": 4700261881895380
+  },
+  {
+    "Name": 90,
+    "lvl": 90,
+    "Shop": 7050392822843070,
+    "Hospital": 7050392822843070,
+    "Residence": 7050392822843070,
+    "PowerPlant": 7050392822843070
+  },
+  {
+    "Name": 91,
+    "lvl": 91,
+    "Shop": 10575589234264600,
+    "Hospital": 10575589234264600,
+    "Residence": 10575589234264600,
+    "PowerPlant": 10575589234264600
+  },
+  {
+    "Name": 92,
+    "lvl": 92,
+    "Shop": 15863383851396900,
+    "Hospital": 15863383851396900,
+    "Residence": 15863383851396900,
+    "PowerPlant": 15863383851396900
+  },
+  {
+    "Name": 93,
+    "lvl": 93,
+    "Shop": 23795075777095400,
+    "Hospital": 23795075777095400,
+    "Residence": 23795075777095400,
+    "PowerPlant": 23795075777095400
+  },
+  {
+    "Name": 94,
+    "lvl": 94,
+    "Shop": 35692613665643000,
+    "Hospital": 35692613665643000,
+    "Residence": 35692613665643000,
+    "PowerPlant": 35692613665643000
+  },
+  {
+    "Name": 95,
+    "lvl": 95,
+    "Shop": 53538920498464600,
+    "Hospital": 53538920498464600,
+    "Residence": 53538920498464600,
+    "PowerPlant": 53538920498464600
+  },
+  {
+    "Name": 96,
+    "lvl": 96,
+    "Shop": 80308380747696800,
+    "Hospital": 80308380747696800,
+    "Residence": 80308380747696800,
+    "PowerPlant": 80308380747696800
+  },
+  {
+    "Name": 97,
+    "lvl": 97,
+    "Shop": 120462571121545000,
+    "Hospital": 120462571121545000,
+    "Residence": 120462571121545000,
+    "PowerPlant": 120462571121545000
+  },
+  {
+    "Name": 98,
+    "lvl": 98,
+    "Shop": 180693856682318000,
+    "Hospital": 180693856682318000,
+    "Residence": 180693856682318000,
+    "PowerPlant": 180693856682318000
+  }
+]
